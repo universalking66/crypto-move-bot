@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+.env
+*.sqlite3
+*.db
+*.log
+crypto_move_bot.local.json

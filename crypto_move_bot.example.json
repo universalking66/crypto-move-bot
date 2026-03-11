@@ -1,0 +1,38 @@
+{
+  "chains": [
+    "ethereum",
+    "bsc",
+    "base",
+    "arbitrum",
+    "solana",
+    "optimism"
+  ],
+  "filters": {
+    "min_liquidity_usd": 100000,
+    "min_volume_5m_usd": 20000,
+    "min_volume_1h_usd": 100000,
+    "min_pair_age_minutes": 1440,
+    "max_pairs": 250,
+    "min_market_cap_usd": 10000000,
+    "rank_by": "market_cap",
+    "keyword_blacklist": []
+  },
+  "top_market_cap_seed_count": 100,
+  "top_volume_seed_count": 100,
+  "signal": {
+    "window_seconds": 60,
+    "poll_interval_seconds": 15,
+    "discovery_interval_seconds": 300,
+    "threshold_percent": 5.0,
+    "cooldown_seconds": 1800,
+    "confirm_samples_required": 2
+  },
+  "feishu": {
+    "webhook_url": ""
+  },
+  "database_path": "crypto_move_bot.sqlite3",
+  "manual_tokens": {
+    "solana": [],
+    "base": []
+  }
+}
